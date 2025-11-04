@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="container">
+      <h1 class="logo">MyPortfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <!-- Left: Text -->
+      <div class="hero-text">
+        <h1>Hey There, I'm <span class="highlight">Shalom</span></h1>
+        <h2><span id="typing"></span></h2>
+        <p>Creative frontend developer crafting sleek experiences.</p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="assets/YourCV.pdf" download class="btn btn-outline">Download CV</a>
+        </div>
+      </div>
+
+      <!-- Right: Profile Picture -->
+      <div class="hero-image">
+        <img src="assets/1755201047439.jpg" alt="My Photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+<section id="projects" class="projects container">
+  <h2>My Projects</h2>
+  <div class="project-grid">
+
+    <div class="project-card">
+      <img src="assets/image-product-desktop.jpg" alt="Music Player">
+      <h3>🎵 Music Player</h3>
+      <p>A sleek Spotify-style music player with playlists, progress tracking, and smooth controls.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download.jpg" alt="Notes App">
+      <h3>📝 Notes App</h3>
+      <p>A mini Notion/Google Keep clone for quick notes that stay saved, even after refresh.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download (1).jpg" alt="Quiz App">
+      <h3>❓ Quiz App</h3>
+      <p>An interactive quiz with real-time scoring, timers, and replay options to test your knowledge.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download (2).jpg" alt="Tech Club Website">
+      <h3>💻 Tech Club Website</h3>
+      <p>A playful landing page with animations designed to attract and engage new members.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download (3).jpg" alt="Watch Store">
+      <h3>⌚ Watch Store</h3>
+      <p>A stylish e-commerce layout showcasing watches in a clean, responsive grid.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download (4).jpg" alt="Book Finder">
+      <h3>📚 Book Finder</h3>
+      <p>Search books instantly with Google Books API and explore details in a sleek modal view.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download (5).jpg" alt="Movie Finder">
+      <h3>🎬 Movie Finder</h3>
+      <p>Discover movies with OMDB API, explore details, and even download your favorites.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download (6).jpg" alt="Auth UI">
+      <h3>🔐 Authentication UI</h3>
+      <p>Login and Register forms with validation and saved user states using localStorage.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download (7).jpg" alt="Online Book Website">
+      <h3>📖 Online Book Website</h3>
+      <p>Read books online with a modern, responsive, and category-based browsing experience.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="assets/download (8).jpg" alt="E-commerce App">
+      <h3>🛒 E-commerce App</h3>
+      <p>A Booking.com-style e-commerce app for food or products, sleek and user-friendly.</p>
+      <div class="card-buttons">
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn btn-outline">Code</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills container">
+    <h2>My Skills</h2>
+    <div class="skill">
+      <p><i class="fa-brands fa-html5"></i> HTML</p>
+      <div class="progress-bar">
+        <div class="progress html">90%</div>
+      </div>
+    </div>
+    <div class="skill">
+      <p><i class="fa-brands fa-css3-alt"></i> CSS</p>
+      <div class="progress-bar">
+        <div class="progress css">85%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact container">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Shalom Akinade. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Floating Hire Me Button -->
+  <a href="#contact" class="hire-me-btn">Hire Me</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
